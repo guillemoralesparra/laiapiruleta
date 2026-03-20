@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-light: #7B906F;
+  --color-sage-dark: #4A5D4E;
+  --color-cream: #FDFBF7;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-sage-dark);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
